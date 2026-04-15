@@ -1,0 +1,9 @@
+# This repo is documentary — no build artifacts expected.
+# Included as a courtesy for contributors who clone and experiment locally.
+
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+*.swp
