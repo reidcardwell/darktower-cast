@@ -6,6 +6,14 @@
 
 ---
 
+## See It In Production
+
+[![Live metrics from /cast pipeline runs — 56 plans executed, 177 phases completed, 708 tasks shipped across 5 production projects.](assets/scrying-glass.png)](https://reidcardwell.ai/scrying)
+
+📊 **Live dashboard:** **[reidcardwell.ai/scrying](https://reidcardwell.ai/scrying)** — auto-updating metrics from real `/cast` runs across 5 production projects. Every plan, phase, and task on that page was orchestrated by the workflow described below.
+
+---
+
 ## What It Does
 
 You hand `/cast` a markdown plan file annotated with phase dependencies:
@@ -169,6 +177,8 @@ A fictional four-phase plan demonstrating the DAG annotations Cast consumes. The
 - **Not runnable.** The command files reference paths like `.claude/scripts/doplan_driver.py` as they appear in a live Claude Code deployment — those paths are flattened here for readability. You can't `git clone` this and run it.
 - **Not a framework.** The full production framework (hooks, installer, learning system, Obsidian sync, multi-project registration) is out of scope. What's here is the `/cast` workflow and the minimum supporting cast of agents.
 - **Not maintained for external use.** Issues and PRs may be ignored; this is a snapshot for reference.
+
+But you _can_ see it run — the [Scrying Glass dashboard](https://reidcardwell.ai/scrying) reflects live metrics from the production version of this pipeline.
 
 ---
 
